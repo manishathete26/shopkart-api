@@ -36,7 +36,8 @@ flowchart LR
 
 | Area | Responsibility |
 | --- | --- |
-| `app/main.py` | Loads configuration, creates tables, repairs legacy refresh-session keys, runs catalog migrations/seeding, configures CORS, and mounts the API router. |
+| `app/main.py` | Loads configuration, initializes the database, configures CORS, and mounts the API router. |
+| `app/db/bootstrap.py` | Creates tables, runs schema and legacy-data migrations, and seeds the product catalog. |
 | `app/api/v1/endpoints/` | HTTP endpoints for auth, catalog, products, cart, wishlist, and order operations. |
 | `app/api/deps.py` | Shared authentication dependencies, including the current-user dependency. |
 | `app/schemas/` | Pydantic request and response schemas. |
